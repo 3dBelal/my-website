@@ -18,6 +18,21 @@ categories:
 
 projects:
   # ---------- Professional Work ----------
+  - id: wearables-cad
+    title: Wearable medical devices — CAD to render
+    category: product
+    caption: >-
+      Housings I designed for a smart headband, an EMG muscle sensor and a
+      smart earbud, then rendered for design review. Shows the starting CAD,
+      a section view, an exploded view and the final renders.
+    media:
+      - engineering/mtm/mtm-05-headband-final-render.jpg
+      - engineering/mtm/mtm-01-headband-original-company-cad.jpg
+      - engineering/mtm/mtm-02-headband-section-battery-under-pcb.jpg
+      - engineering/mtm/mtm-04-headband-exploded.jpg
+      - engineering/mtm/mtm-07-emg-final-render.jpg
+      - engineering/mtm/mtm-09-earbud-final-render.jpg
+
   - id: shoelace
     title: Shoelace — product animation
     category: product
